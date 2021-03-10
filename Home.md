@@ -23,14 +23,30 @@ Choose a specific date (past-present-future) <br>
 Basic NotePad ribbon functionalities: <br>
 Bolding, italics, underlinings, highlightings, bullet points <br>
 
-Flow of the website: <br>
+Implementation of the website: <br>
 
 Home page <br>
 - Login <br>
 - Create a account <br>
 - Forgot password <br>
+- After logging in we go to To do Lists page (toDoLists.html)
 
-to do list should shown on logging in with the current date <br>
+To do lists page <br>
+- List all widgets (task cards) 
+  - A calendar icon pop-up > pick date > done
+  - A plus sign takes you to to create tasks page (createTasks.html) (the only way to navigate to the create tasks page)
+  - Collaboration > pop-up screen (username) > done and pop-up closes with a indication of collaborators added
+- Existing To do list 
+  - Date
+  - Title
+ <br>
+
+Create tasks page <br>
+- create tasks form
+- Show Date
+- Show title
+- 
+
 There should be a link to select a different date <br>
 Help page <br>
 Link to todo lists page <br>
