@@ -23,10 +23,13 @@ Choose a specific date (past-present-future) <br>
 Basic NotePad ribbon functionalities: <br>
 Bolding, italics, underlinings, highlightings, bullet points <br>
 
+Flow of the website: <br>
+
 Home page <br>
-Login <br>
-Create a account <br>
-Forgot password <br>
+- Login <br>
+- Create a account <br>
+- Forgot password <br>
+
 to do list should shown on logging in with the current date <br>
 There should be a link to select a different date <br>
 Help page <br>
@@ -43,8 +46,6 @@ Forgotten password <br>
 Change password page <br>
 HomePage (create to do list page) <br>
 Page of todo lists <br>
-Calendar dropdown (pop-up) (select date) > create todo list page (CRUD) → Javascript <br>
-
 
 Tech stack:<br>
 AWS cloud storage - free trial 1 year <br>
