@@ -51,7 +51,6 @@ Tech stack:<br>
 AWS cloud storage - free trial 1 year <br>
 MySQL database <br>
 Java - Spring Boot framework which uses the MVC model <br>
-The main purpose of java will be to insert into a database <br>
 HTML <br>
 CSS <br>
 JavaScript <br>
